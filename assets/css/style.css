@@ -1,0 +1,15 @@
+:root{
+
+  /* Colors */
+
+  --turquoise:#00ffaa; --light-turquoise:#67ffca; --dark-turquoise:#00ab72; --very-dark-turquoise:#003329;
+  --bg-color:#0b0b0e; --light-bg-color:#101014; --lighter-bg-color:#121217; --very-light-bg-color: #17171c;
+  --text-color:#ffffff;
+
+  /* jsp qw dire */
+
+  --shadow: 12px 12px 5px #000000;
+
+}
+
+body { background-color: var(--bg-color); }

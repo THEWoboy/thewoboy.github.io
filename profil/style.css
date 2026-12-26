@@ -1,0 +1,39 @@
+.profile-card {
+
+  width: 90%;
+
+  margin: auto;
+
+  background-color: var(--light-bg-color);
+  border-radius: 35px;
+  box-shadow: var(--shadow);
+  text-align: center;
+
+}
+
+.profile-card h1 {
+
+  font-family: 'Lilita One', cursive;
+
+  color: var(--turquoise);
+
+  text-align: center;
+
+  font-size: 3em;
+
+
+}
+
+.exophase-gamer-card {
+
+  margin: 20px auto;
+  text-align: center;
+
+}
+
+.exophase-gamer-card img {
+
+  border-radius: 35px;
+  box-shadow: var(--shadow);
+
+}
