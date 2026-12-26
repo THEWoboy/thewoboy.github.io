@@ -1,6 +1,6 @@
 .profile-card {
 
-  width: 90%;
+  width: 70%;
 
   margin: auto;
   padding: 16px;
@@ -12,6 +12,13 @@
 
 }
 
+.profile-card #pfp {
+
+  width: 15%;
+  height: 15%;
+
+}
+
 .profile-card h1 {
 
   font-family: 'Lilita One', cursive;
@@ -20,7 +27,7 @@
 
   text-align: center;
 
-  font-size: 3em;
+  font-size: 55px;
 
 
 }
