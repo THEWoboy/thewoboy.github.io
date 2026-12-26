@@ -3,6 +3,7 @@
   width: 90%;
 
   margin: auto;
+  padding: 16px;
 
   background-color: var(--light-bg-color);
   border-radius: 35px;
@@ -33,7 +34,7 @@
 
 .exophase-gamer-card img {
 
-  border-radius: 35px;
+  border-radius: 25px;
   box-shadow: var(--shadow);
 
 }
