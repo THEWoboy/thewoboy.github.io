@@ -29,8 +29,8 @@ p {
 .profile-card .pfp {
 
   position: relative;
-  width: 175px;
-  height: 175px;
+  width: 150px;
+  height: 150px;
   margin: 0 auto;
 
 }
@@ -65,8 +65,22 @@ p {
 
   text-align: center;
 
-  font-size: 55px;
+  font-size: 48px;
 
+
+}
+
+.profile-card #links {
+
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+.profile-card #links .icon {
+
+  width: 48px;
 
 }
 
