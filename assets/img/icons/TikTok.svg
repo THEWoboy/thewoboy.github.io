@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="512"
+   height="512"
+   viewBox="-4.70996 -5.99963 713.13411 768.00066"
+   fill="none"
+   color="#171717"
+   font-family="system-ui, sans-serif"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="TikTok.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   inkscape:export-filename="TikTok.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="1.4234207"
+     inkscape:cx="198.81684"
+     inkscape:cy="248.34541"
+     inkscape:window-width="1920"
+     inkscape:window-height="991"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <path
+     fill="currentColor"
+     fill-rule="evenodd"
+     clip-rule="evenodd"
+     d="m 503.19848,250.85051 v 268.167 c 0,133.90455 -109.07513,242.98352 -242.97969,242.98352 -51.60995,0 -99.87257,-16.46207 -139.2072,-44.07933 C 58.244909,673.84621 17.236807,601.03218 17.236807,519.01751 c 0,-134.18488 108.798263,-242.98161 242.701663,-242.98161 11.15942,0 22.03775,0.83712 32.91646,2.23219 v 134.74244 h -1.1136 c -4.74239,-1.39392 -9.76511,-2.79167 -14.78399,-3.62495 h -2.23488 c -5.02041,-0.5568 -9.76357,-1.39776 -15.06469,-1.39776 -61.37007,0 -111.30655,49.93532 -111.30655,111.30617 0,61.37469 49.93648,111.31 111.30655,111.31 61.37506,0 111.31039,-49.93531 111.31039,-111.31 V -5.99963 h 131.95 c 0,11.437433 1.11744,22.596082 3.06816,33.475563 9.48479,50.214495 39.05661,93.454407 80.62458,120.514487 29.01119,18.9692 63.04508,29.84906 99.86682,29.84906 V 309.7914 c -68.2214,0 -131.7196,-21.96018 -183.27924,-58.94089 z"
+     id="path1"
+     style="fill:#00ffaa;fill-opacity:1;stroke-width:38.4" />
+</svg>
